@@ -1,0 +1,5 @@
+nnUNet_wandb_enabled=1 nnUNetv2_train 400 3d_fullres 0 -p "nnUNetPatchSize160Spacing075_Shallow=CE+0.5FT(alpha=0.3)_CenterHeatmapShallow_AdaptiveSigma_lam01_con26Plans" -tr "nnUNetTrainerwShallowCEnFTCenterHeatmapShallow_1500EP"
+nnUNet_wandb_enabled=1 nnUNetv2_train 400 3d_fullres 1 -p "nnUNetPatchSize160Spacing075_Shallow=CE+0.5FT(alpha=0.3)_CenterHeatmapShallow_AdaptiveSigma_lam01_con26Plans" -tr "nnUNetTrainerwShallowCEnFTCenterHeatmapShallow_1500EP"
+nnUNet_wandb_enabled=1 nnUNetv2_train 400 3d_fullres 2 -p "nnUNetPatchSize160Spacing075_Shallow=CE+0.5FT(alpha=0.3)_CenterHeatmapShallow_AdaptiveSigma_lam01_con26Plans" -tr "nnUNetTrainerwShallowCEnFTCenterHeatmapShallow_1500EP"
+nnUNet_wandb_enabled=1 nnUNetv2_train 400 3d_fullres 3 -p "nnUNetPatchSize160Spacing075_Shallow=CE+0.5FT(alpha=0.3)_CenterHeatmapShallow_AdaptiveSigma_lam01_con26Plans" -tr "nnUNetTrainerwShallowCEnFTCenterHeatmapShallow_1500EP"
+nnUNet_wandb_enabled=1 nnUNetv2_train 400 3d_fullres 4 -p "nnUNetPatchSize160Spacing075_Shallow=CE+0.5FT(alpha=0.3)_CenterHeatmapShallow_AdaptiveSigma_lam01_con26Plans" -tr "nnUNetTrainerwShallowCEnFTCenterHeatmapShallow_1500EP"

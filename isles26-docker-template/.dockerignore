@@ -1,0 +1,9 @@
+.git
+.gitignore
+__pycache__
+*.py[cod]
+*.log
+.DS_Store
+.idea
+.vscode
+
