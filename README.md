@@ -1,4 +1,4 @@
-# ISLES26 QuIIL DeepClue
+# ISLES26 QuIIL-DeepClue
 
 This project is based on [nnU-Net v2](https://github.com/MIC-DKFZ/nnUNet) and was developed for the [ISLES26 challenge](https://isles-26.grand-challenge.org/).
 
